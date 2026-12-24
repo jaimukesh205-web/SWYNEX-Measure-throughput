@@ -1,0 +1,6 @@
+﻿"station","servers","jobs_completed","throughput_shift_jph","throughput_active_jph","avg_wait_min","max_wait_min","avg_turnaround_min","max_queue_depth","utilization_pct","makespan_min"
+"Station 1","2","5","4","4.92","0","0","6","0","20","61"
+"Station 2","2","5","4","5.66","0.4","2","6","1","18.67","53"
+"Station 3","2","5","4","4.35","0","0","5.2","0","17.33","69"
+"Station 4","2","5","4","4.55","0","0","5.2","0","17.33","66"
+"Station 5","2","4","3.2","4.07","0","0","6.25","0","16.67","59"

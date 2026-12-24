@@ -1,0 +1,7 @@
+﻿SWYNEX Task 4: Throughput & Staffing Validation Log
+Timestamp: 2026-12-24 11:08:34
+===================================================
+[T01] PASS | Exit 0; Comparison complete: ScenarioA(completed=24, avg_wait=1.38, violations=0) vs ScenarioB(completed=24, avg_wait=0.08, violations=0)
+[T02] PASS | Exit 2; INPUT_VALIDATION_ERROR: Row 2 (JOB-SYN-001): Invalid or missing arrival_min ''; Row 3 (JOB-SYN-002): Invalid or missing priority ''
+[T03] PASS | Scenario A: Exit 3 (Simulation complete (servers=1): completed=3/4, avg_wait=7 min, shift_jph=2.4, violations=2); Scenario B: Exit 0 (Simulation complete (servers=2): completed=4/4, avg_wait=3 min, shift_jph=3.2, violations=0)
+[T04] PASS | Exit 3; CONSTRAINT_VIOLATION: MAX_PROCESS_EXCEEDED: JOB-SYN-401 at Station 1 process_min=18 > 15; MAX_PROCESS_EXCEEDED: JOB-SYN-401 at Station 1 process_min=18 > 15
